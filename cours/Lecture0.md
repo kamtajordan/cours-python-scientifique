@@ -5,7 +5,7 @@ Since software management is not officially part of this course, we will only co
 
 ### Why use git?
 
-![](pictures/final.jpg) 
+![](../images/final.jpg) 
 
 ### What is git?
 
@@ -15,7 +15,7 @@ Git is a free and open source distributed version control system designed to han
 
 GitHub is an Internet hosting service for software development and version control using Git.
 
-![](pictures/git_cartoon.png) 
+![](../images/git_cartoon.png) 
 
 ###  Let's start! Local software:
 
@@ -97,7 +97,7 @@ Now you need to "commit" the changes:
 git commit -m "USEFUL MESSAGE"
 ```
 
-![](pictures/git_commit.png)
+![](../images/git_commit.png)
 
 `git push SHORT_NAME_YOU_CHOSE_FOR_YOUR_FORK_REMOTE main`
 
@@ -106,7 +106,7 @@ Check online if the changes got uploaded.
 
 ### Fun picture
 
-![](pictures/fire.png)
+![](../images/fire.png)
 
 
 ### Gitignore
@@ -210,7 +210,7 @@ Here is an example you can find on the internet:
 	lg = log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all
 ``` 
 The result should look like this:
-![](pictures/git_lg.png)
+![](../images/git_lg.png)
 
 
 ### Creating branches from the old commits

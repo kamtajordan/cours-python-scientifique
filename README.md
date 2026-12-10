@@ -1,36 +1,35 @@
-### ScientificPython_diploma25
+# Cours de Python scientifique
 
-January 12-16
+Cours intensif de Python pour les sciences (diplôme ICTP, janvier 2026), complété par mes traductions françaises et mes exercices.
 
-#### Monday: 10:00 - 13:00; 14:00 - 18:00
+## Organisation
 
- - intro to git
- - conda
- - jupyter
- - variables, types
- - lists, tuples, sets
- - control flow
- - functions
- - exercises 
+| Dossier | Contenu |
+|---|---|
+| `cours/` | Cours 0 à 9 (`LectureN-*.ipynb` et `.md`) |
+| `exercices/` | Énoncés des exercices |
+| `solutions/` | Corrections (notebooks et scripts Python) |
+| `examen-blanc/` | Examen blanc (méthode de Jacobi) et ses figures |
+| `traductions-fr/` | Traductions françaises des cours 1 à 3 |
+| `data/` | Fichiers de données utilisés par les cours et les exercices |
+| `images/` | Illustrations des cours |
 
-#### Tuesday : 10:00 - 13:00; 14:00 - 18:00
-  
-  - sympy
-  - numpy
-  - scipy
-  - matplotlib
-  - decorators
-  - exercises
+Les notebooks de `cours/`, `exercices/` et `solutions/` lisent les fichiers avec `../data/` et `../images/` : les ouvrir depuis leur dossier (Jupyter le fait par défaut).
 
+## Programme
 
-#### Wednesday :
+Programme d'origine (12 au 16 janvier) :
 
-  - scripts
-  - classes
-  - Exercises
+| Jour | Thèmes |
+|---|---|
+| Lundi | intro à git, conda, Jupyter, variables et types, listes, tuples, ensembles, structures de contrôle, fonctions, exercices |
+| Mardi | sympy, numpy, scipy, matplotlib, décorateurs, exercices |
+| Mercredi | scripts, classes, exercices |
+| Jeudi | séance de code en direct, pandas, exercices |
 
-### Thursday
-  - live coding session
-  - pandas
-  - exercises
+## Environnement
 
+```bash
+conda activate climate
+jupyter lab
+```
